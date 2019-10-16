@@ -7,15 +7,28 @@ This project is meant to develop an open-source kiosk framework that can be appl
 ## 2. Points of Contact
 
 Drew Ballard
+
 Email: [ChristianBallard@my.unt.edu](mailto:ChristianBallard@my.unt.edu)
 
+***
+
+
 Kendal Huckabee | Team Scribe
+
 Email: [KendalHuckabee@my.unt.edu](mailto:KendalHuckabee@my.unt.edu)
 
+***
+
+
 Jon Mays
+
 Email: [JonathanMays@my.unt.edu](mailto:JonathanMays@my.unt.edu)
 
+***
+
+
 Matthew McKelvain | Project Manager
+
 Email: [MatthewMcKelvain@my.unt.edu](mailto:MatthewMcKelvain@my.unt.edu)
 
 ## 3. Introduction
