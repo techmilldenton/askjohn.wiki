@@ -7,27 +7,15 @@ This project is meant to develop an open-source kiosk framework that can be appl
 ## 2. Points of Contact
 
 Drew Ballard
-
-Phone: 903.941.0117
-
 Email: [ChristianBallard@my.unt.edu](mailto:ChristianBallard@my.unt.edu)
 
 Kendal Huckabee | Team Scribe
-
-Phone: 903.721.2228
-
 Email: [KendalHuckabee@my.unt.edu](mailto:KendalHuckabee@my.unt.edu)
 
 Jon Mays
-
-Phone: 505.280.8804
-
 Email: [JonathanMays@my.unt.edu](mailto:JonathanMays@my.unt.edu)
 
 Matthew McKelvain | Project Manager
-
-Phone: 817.832.6966
-
 Email: [MatthewMcKelvain@my.unt.edu](mailto:MatthewMcKelvain@my.unt.edu)
 
 ## 3. Introduction
