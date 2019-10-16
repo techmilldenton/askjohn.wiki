@@ -1,5 +1,3 @@
-# System Requirements Specifications
-
 ## 1. Project Summary
 
 The kiosk project was inspired by a kiosk that is set up in downtown Dallas. Most communities don&#39;t have the money to set up such a kiosk but could benefit greatly through its utility for community awareness, tourism, and community feedback.
